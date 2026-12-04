@@ -3,8 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "tonesmith.app",
-    "sha256_cert_host_fingerprints": [
-      "2A:DE:34:1A:C4:D8:1B:46:29:7D:8F:0A:A0:60:15:97:DB:03:BC:6B:C9:C1:36:59:DB:C4:B9:4E:5B:C5:BA:16"
+    "sha256_cert_fingerprints": [
+      "2A:DE:34:1A:C4:D8:1B:46:29:7D:8F:0A:A0:60:15:97:DB:03:BC:6B:C9:C1:36:59:DB:C4:B9:4E:5B:C5:BA:16",
+      "E0:FF:B8:AA:68:55:F5:60:6C:08:37:58:44:59:1A:DC:52:41:BB:98:DE:3D:92:65:3A:08:5C:02:3F:0A:0C:7B"
     ]
   }
 }]

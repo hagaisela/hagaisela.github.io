@@ -24,14 +24,14 @@ even though it is committed — silently breaking App Link verification. If the 
 
 ## Release-key law: APPEND, never replace
 
-`sha256_cert_host_fingerprints` currently holds the debug keystore's SHA-256 fingerprint
-(the key every rig debug build signs with). When a release keystore is created, add its
-fingerprint as a **SECOND entry in the array** — never replace or remove the debug one:
+`sha256_cert_fingerprints` holds the debug keystore's SHA-256 fingerprint (first entry, the key
+every rig debug build signs with) alongside the release keystore's SHA-256 fingerprint (second
+entry). Never replace or remove the debug entry:
 
 ```json
-"sha256_cert_host_fingerprints": [
+"sha256_cert_fingerprints": [
   "2A:DE:...debug...",
-  "AA:BB:...release..."
+  "E0:FF:...release..."
 ]
 ```
 
